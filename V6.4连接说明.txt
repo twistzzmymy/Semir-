@@ -1,0 +1,3 @@
+外部 Chrome：使用已有支持 CDP 的业务浏览器，或在 Windows 命令行运行（路径按实际安装位置调整）：
+"C:\Program Files\Google\Chrome\Application\chrome.exe" --remote-debugging-address=127.0.0.1 --remote-debugging-port=9222 --user-data-dir="%LOCALAPPDATA%\ActivityWorkbench\CDPChrome"
+先人工登录，完成平台验证。工作台浏览器管理选择外部 Chrome CDP，端口9222，保存连接，再启动/连接。不要将调试端口暴露到网络。普通默认 Chrome 用户目录不一定支持调试连接。断开外部连接不应关闭浏览器。若同平台多个未绑定标签页，请仅保留目标页。外部下载事件及真实登录需 Windows 验证。

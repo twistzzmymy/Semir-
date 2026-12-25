@@ -1,0 +1,1 @@
+V6.5 CDP连接专项修复。保留原独立Chrome启动器和诊断备份。强制重连仅释放本地Playwright连接；意外断开最多尝试三次，不自动重放业务任务。诊断中断保留记录，需重新导出。日志：%LOCALAPPDATA%\ActivityWorkbench\browser-service.log。Windows实际连接尚未验证。精准采集规则未修改。旧目录回归测试仍有一项失败。

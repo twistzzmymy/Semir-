@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# 运行时数据（不入库）
+local.db
+*.db
+exports/
+review/
+Chrome/
+chrome-downloads/
+*.log
+
+# 前端依赖库（01-Install.cmd 自动下载，第三方文件不提交）
+xlsx.full.min.js
+jszip.min.js
+echarts.min.js
+
+# 系统文件
+.DS_Store
+Thumbs.db
+desktop.ini

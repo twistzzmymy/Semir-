@@ -1,0 +1,7 @@
+V6.4.2 外部 CDP 单一连接测试版
+先结束旧版诊断并保存。退出旧版工作台，正常关闭占用专用目录的旧 Chrome（不要删除目录）。
+运行 04-Start-Business-Chrome.cmd，默认端口 9222，默认目录 %LOCALAPPDATA%\ActivityWorkbench\Chrome；可输入之前成功使用的专用目录。若已有外部 CDP Chrome，可直接使用，不必运行启动器。
+在 Chrome 中完成官方登录，再启动 00-Launch.cmd，在浏览器管理保存同一端口并连接。
+旧 managed 配置自动按 external 读取，不再启动 Playwright 管理浏览器。断开仅停止本地 Playwright 连接。不要同时用多个工作台控制同一浏览器。
+目录设置仅为参考，启动器输入的目录才是实际 Chrome 目录。端口占用时启动器停止，不自动杀进程。Chrome 同目录已有实例时可能忽略启动参数，请正常关闭该实例后重试。
+保留 V6.4.1 诊断保存逻辑。未在 Windows 或真实千牛环境验证，不保证登录成功。
